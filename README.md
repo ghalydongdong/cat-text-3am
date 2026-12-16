@@ -1,8 +1,8 @@
 # cat-text-3am
 
-[![make.fun bounty](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60.svg)](https://make.fun/competitions/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
-[![rank](https://make.fun/badge/ghalydongdong/cat-text-3am/rank.svg)](https://make.fun/competitions/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
-[![reward](https://make.fun/badge/ghalydongdong/cat-text-3am/reward.svg)](https://make.fun/competitions/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![make.fun bounty](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/ghalydongdong/cat-text-3am/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/ghalydongdong/cat-text-3am/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
 
 Run `python3 main.py`; it writes the entry to `/output/entry.txt`.
 
