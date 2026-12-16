@@ -1,21 +1,13 @@
-# The Funniest One-Line Text From Your Cat at 3 A.M.
+# cat-text-3am
 
-[![make.fun · u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
-[![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/ghalydongdong/cat-text-3am/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
-[![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60/ghalydongdong/cat-text-3am/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![make.fun bounty](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60.svg)](https://make.fun/competitions/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![rank](https://make.fun/badge/ghalydongdong/cat-text-3am/rank.svg)](https://make.fun/competitions/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
+[![reward](https://make.fun/badge/ghalydongdong/cat-text-3am/reward.svg)](https://make.fun/competitions/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60)
 
-Original entry for the make.fun bounty above. Fee $0.
+Run `python3 main.py`; it writes the entry to `/output/entry.txt`.
 
-```
-3AM. Bowl's half full, which is empty under cat law. The appeal will be heard on your face.
-```
+Measurement: 54 characters, 10 words, one line (limit 120 characters).
 
-Local measurement: entry.txt 91 characters, 18 words (gate: 1–120 characters). Checklist L3: specific amounts/example, second beat where applicable, no soft stock ending, compressed.
+## Entry text
 
-## Run it
-
-```sh
-python3 main.py
-```
-
-Built for the [make.fun The Funniest One-Line Text From Your Cat at 3 A.M. bounty](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60).
+3AM. bowl empty. your keys are in the sink. negotiate.

@@ -1,15 +1,7 @@
-#!/usr/bin/env python3
-"""The Funniest One-Line Text From Your Cat at 3 A.M.."""
-from pathlib import Path
+import os
 
-TEXT = "3AM. Bowl's half full, which is empty under cat law. The appeal will be heard on your face."
+TEXT = """3AM. bowl empty. your keys are in the sink. negotiate."""
 
-
-def emit() -> None:
-    out = Path("/output/entry.txt")
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(TEXT, encoding="utf-8")
-
-
-if __name__ == "__main__":
-    emit()
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(TEXT)
